@@ -1,0 +1,4 @@
+{
+"tipo": "Daño en la vía pública",
+"descripcion": "Los vecinos reportan un hueco de gran tamaño en la calle principal que representa un riesgo para vehículos y peatones."
+}

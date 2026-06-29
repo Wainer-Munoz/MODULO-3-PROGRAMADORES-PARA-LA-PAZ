@@ -1,0 +1,6 @@
+Al enviar una solicitud POST a la ruta `/registro` con un nombre y un mensaje en formato JSON, el servidor responde con un objeto JSON que confirma que los datos fueron recibidos correctamente. Además, devuelve el nombre y el mensaje enviados en la solicitud, lo que permite comprobar que la información llegó al servidor y fue procesada correctamente.
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
