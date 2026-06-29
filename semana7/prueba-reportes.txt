@@ -1,0 +1,23 @@
+Al realizar una petición POST a la ruta http://localhost:3000/reportes se registra un nuevo reporte en el almacenamiento temporal del servidor.
+
+Después de enviar los datos:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+El servidor guarda el reporte en el arreglo de memoria y asigna un identificador automático.
+
+Al consultar la ruta GET http://localhost:3000/reportes, el servidor devuelve todos los reportes registrados en formato JSON.
+
+Respuesta obtenida:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto sucede porque la información se almacena temporalmente en la variable reportes mientras el servidor está ejecutándose.
